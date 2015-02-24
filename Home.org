@@ -1,5 +1,15 @@
 #+TITLE: Multi Timer
+#+AUTHOR: Jeremy LeJyBy
 
 * Introduction
 
   When doing a presentation for a course, it is useful to have a timer showing the time left. There are several timer applications in the Android Market, but quite few which allow a full screen timer. This seems like a good candidate of a first application for students to learn how to program for Android: it is simple and they can test and evaluate themselves the result. 
+
+* Steps in Development (for students)
+
+  1. Simple Chronometer displaying time since the application was launched, in full screen.
+  2. Application with two pages:
+     - One "Menu" with a simple, large, "start" button, and
+     - one full screen "Chronometer" with a small "stop" button.
+     - BONUS :: make a pause button.
+  3. (...)
